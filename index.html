@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071006">
+  <meta name="description" content="cenzorthesis — релизы, тексты, видео и артефакты. Андеграунд-хип-хоп с 2010 года.">
+  <title>cenzorthesis</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <script defer src="app.js"></script>
+  <script defer src="crt.js"></script>
+</head>
+<body>
+  <div class="crt-background" aria-hidden="true"></div>
+  <div class="terminal">
+    <header class="hero" data-page="home">
+      <a href="#/" class="home-link" hidden data-nav="home" aria-label="На главную" title="На главную">
+        <span class="home-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      </a>
+      <nav class="navigation" aria-label="Основное меню">
+        <a class="metal" href="#/releases" data-nav="releases">релизы</a>
+        <a class="metal" href="#/lyrics" data-nav="lyrics">тексты</a>
+        <a class="metal" href="#/video" data-nav="video">видео</a>
+        <a class="metal" href="#/artifacts" data-nav="artifacts">артефакты</a>
+      </nav>
+    </header>
+    <main id="view" tabindex="-1"><p class="muted">Загрузка каталога…</p></main>
+  </div>
+  <noscript>Для просмотра каталога включи JavaScript.</noscript>
+</body>
+</html>
