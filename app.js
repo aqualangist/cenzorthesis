@@ -35,7 +35,7 @@ function duration(seconds) {
 }
 
 function releasePath(release) { return `#/releases/${release.id}`; }
-function releaseMeta(release) { return [year(release), String(release.tracks.length)].filter(Boolean).join(' · '); }
+function releaseMeta(release) { return year(release); }
 function art(release, lazy = true) { return el('img', { class: 'art', src: release.art, alt: `Обложка «${release.title}»`, loading: lazy ? 'lazy' : 'eager', width: '600', height: '600' }); }
 function panelHeading(title) { return el('div', { class: 'panel-heading' }, [el('h2', { text: title })]); }
 
